@@ -1,0 +1,5 @@
+pywebview>=5.0
+pyinstaller>=6.0
+python-can>=4.6
+cantools>=39.0
+pyserial>=3.5
